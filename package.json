@@ -1,0 +1,8 @@
+{
+  "name": "dealer-fb-backend",
+  "version": "1.1.0",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
