@@ -1,4 +1,6 @@
-# Dealer FB Assistant -- backend
+# MyLoan Marketplace Tool -- backend
+
+Created by TJ.
 
 Vercel serverless functions that hold the Anthropic API key server-side, so
 it never ships inside the Chrome extension:
