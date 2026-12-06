@@ -77,8 +77,8 @@ as a general-purpose Claude proxy with a custom prompt.
   it from cache.
 - Limits: questions up to 2,000 characters, 1,000 vehicles, 500 other posted
   listings. Answers are plain text for the narrow side panel.
-- If answers take longer than the plan's function time limit, set
-  `maxDuration` for `api/ask-inventory.js` in a `vercel.json`.
+- `vercel.json` gives this function up to 60 seconds (`maxDuration`), since
+  a long answer can take longer than the default limit.
 
 **Test it directly:**
 ```
